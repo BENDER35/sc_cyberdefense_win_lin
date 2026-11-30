@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+7c38766debfc2b31909daa2c6510b376343d5ea516b759d7dd0146839f3bce79  sc_cyberdefense_win_lin_v1.0.0.zip
+654526163c8aa6292b8a55fc889e4182dd26907ebec3183cb90e400987979696  install_cyberdefense.ps1
